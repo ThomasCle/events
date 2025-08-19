@@ -10,6 +10,7 @@ An ultra lightweight, type-safe Swift package for implementing the observer patt
 
 - 🔄 **Type-safe event system** - Generic implementation ensures compile-time type safety
 - 🧵 **Swift Concurrency** - Built on Swift's actor model for thread safety and designed for Swift's modern concurrency model.
+- ⚡ **Guaranteed event ordering** - Events are delivered to each subscriber in firing order, no race conditions
 - 🧪 **Comprehensive testing** - Thoroughly tested for reliability
 - 📚 **Minimal API** - Simple, intuitive interface with powerful capabilities.
 
@@ -119,20 +120,6 @@ The Events package automatically manages memory for you:
 - Subscribers are held with **weak references** to prevent retain cycles
 - Event system automatically cleans up references to deallocated subscribers
 - No need to manually unsubscribe when objects are deallocated
-
-## Performance 🏎️💨
-
-Before actor improvements:
-```
-🔥 Performance Baseline Results:
-   Events fired per subscriber: 10_000
-   Subscribers: 1000
-   Expected total handlers: 10_000_000
-   Completed handlers: 10_000_000
-   Total duration: 30.615 seconds
-   Events per subscriber per second: 327
-   Handler executions per second: 326638
-```
 
 ## Contributing
 
