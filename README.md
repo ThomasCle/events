@@ -10,6 +10,7 @@ An ultra lightweight, type-safe Swift package for implementing the observer patt
 
 - 🔄 **Type-safe event system** - Generic implementation ensures compile-time type safety
 - 🧵 **Swift Concurrency** - Built on Swift's actor model for thread safety and designed for Swift's modern concurrency model.
+- ⚡ **Guaranteed event ordering** - Events are delivered to each subscriber in firing order, no race conditions
 - 🧪 **Comprehensive testing** - Thoroughly tested for reliability
 - 📚 **Minimal API** - Simple, intuitive interface with powerful capabilities.
 
