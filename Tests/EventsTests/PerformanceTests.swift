@@ -48,7 +48,7 @@ struct PerformanceTests {
         }
         
         // Wait for any nested Tasks to complete
-        try? await Task.sleep(nanoseconds: 100_000_000)
+        await event.waitForPendingEvents()
         
         // Verify results
         let counts = await counter.getCounts()

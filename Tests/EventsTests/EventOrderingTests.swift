@@ -54,8 +54,8 @@ struct EventOrderingTests {
         // Check immediately - handler should not have completed yet
         #expect(await state.get() == nil)
         
-        // Wait enough time for the handler to complete
-        try? await Task.sleep(nanoseconds: 200_000_000) // 200ms
+        // Wait for the handler to complete
+        await event.waitForPendingEvents()
         
         // Now the handler should have completed
         #expect(await state.get() == "test")

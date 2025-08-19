@@ -92,8 +92,8 @@ struct BasicEventTests {
         #expect(await counter.count == 1)
         
         await event.fire()
-        // Give some time for the non-waiting fire to complete
-        try? await Task.sleep(nanoseconds: 10_000_000)
+        // Wait for the non-waiting fire to complete
+        await event.waitForPendingEvents()
         #expect(await counter.count == 2)
     }
 }
